@@ -6,8 +6,8 @@ digital logic to bootable disk images and reproducible Linux environments.
 
 ## Current work
 
-- **Sentinel** — an FPGA Ethernet datapath developed with C++, HLS, and Verilator
-- **Shard** — a C++ local-inference project built around llama.cpp
+- **[Sentinel](https://github.com/Abdirix/sentinel)** — a Verilator-simulated AXI4-Stream Ethernet datapath in SystemVerilog and C++
+- **[Shard](https://github.com/Abdirix/shard)** — a C++20 coordinator/worker runtime for local GGUF inference with pinned llama.cpp
 - **[Jingle HA](https://github.com/Abdirix/Jingle)** — Raspberry Pi/K3s high availability for an edge autoscaler
 
 ## Featured projects
@@ -21,4 +21,4 @@ digital logic to bootable disk images and reproducible Linux environments.
 
 ## Technologies
 
-`C` · `C++` · `Verilog` · `Python` · `Nix` · `Linux` · `Git`
+`C` · `C++` · `SystemVerilog` · `Python` · `Nix` · `Linux` · `Git`
