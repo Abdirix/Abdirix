@@ -8,7 +8,7 @@ digital logic to bootable disk images and reproducible Linux environments.
 
 - **Sentinel** — an FPGA Ethernet datapath developed with C++, HLS, and Verilator
 - **Shard** — a C++ local-inference project built around llama.cpp
-- **Jingle HA** — Raspberry Pi/K3s high availability for an edge autoscaler
+- **[Jingle HA](https://github.com/Abdirix/Jingle)** — Raspberry Pi/K3s high availability for an edge autoscaler
 
 ## Featured projects
 
