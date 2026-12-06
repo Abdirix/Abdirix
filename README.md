@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Abdirix</h1>
-<h3 align="center">FPGA, embedded systems, and low-level software</h3>
+<h3 align="center">Low-level software and systems programming</h3>
 
-I build systems where software meets hardware, from microcontrollers and
-digital logic to bootable disk images and reproducible Linux environments.
+I build close-to-the-metal software, from network datapaths and distributed
+inference runtimes to bootable disk images and reproducible Linux environments.
 
 ## Current work
 
